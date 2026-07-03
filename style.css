@@ -1,0 +1,123 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+}
+
+.card-container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color:azure;
+}
+
+
+
+.to-do-card{
+    display: flex;
+    flex-direction: column;
+    border: 8px solid;
+    border-radius: 25px;
+    padding: 35px;
+    background: linear-gradient(135deg, #dce1f0, #8986c4 );
+    box-shadow: 0px 3px 15px 10px #cda9a9;
+}
+
+.to-do-header{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 30px;
+}
+
+.to-do-title{
+    font-size: 50px;
+    font-weight: 800;
+}
+
+.input-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-container button img{
+    width: 50px;
+    flex: 0.5;
+    height: 50px;
+    border-radius: 50%;
+    background: transparent;
+}
+
+.input-container input{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS';
+    border: 1px solid;
+    border-radius: 35px;
+    text-align: center;
+}
+
+.input-container input:hover{
+    transform: scale(1.01);
+    color: #5652a3;
+    transition: 0.3s;
+}
+
+ul{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    margin-top: 35px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+li img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: #858495;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 400px;
+    border: 1px solid #fefe;
+    border-radius: 35px;
+    text-align: center;
+    padding: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: -30px;
+    background: linear-gradient(135deg, hsl(145, 26%, 66%), #626175 );
+}
+
+li:hover{
+    transform: scale(1.05);
+    transition: 0.4s;
+}
+
+.delBtn{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border:brown 4px solid;
+    padding: 5px;
+    cursor: pointer;
+    background: #fff;
+    transition: transform 0.3s ease;
+}
+
+.delBtn:hover{
+    transform: scale(1.13);
+    transform: scale(1.3);
+}
+
